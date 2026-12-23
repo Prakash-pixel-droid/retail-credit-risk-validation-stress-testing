@@ -44,7 +44,7 @@ Conclusion: the model ranks borrowers well but should not set reserves without a
 
 ## Reports
 
-Validation report: to be added to this repo as a PDF.
+Validation report: [reports/validation_report.pdf](reports/validation_report.pdf)
 
 ## Reproduce
 
