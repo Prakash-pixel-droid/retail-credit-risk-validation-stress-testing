@@ -1,0 +1,6 @@
+.venv/
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+01_explore
